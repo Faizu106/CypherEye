@@ -77,32 +77,9 @@ git clone https://github.com/yourusername/cyphereye.git
 
 cd cyphereye
 
-
-### 2. Create Virtual Environment
-
-
-python -m venv venv
-
-
-### 3. Activate Virtual Environment
-
-**Windows**
-
-
-venv\Scripts\activate
-
-
-**Linux / macOS**
-
-
-source venv/bin/activate
-
-
-### 4. Install Dependencies
-
+### 2. Install Dependencies
 
 pip install -r requirements.txt
-
 
 ---
 
